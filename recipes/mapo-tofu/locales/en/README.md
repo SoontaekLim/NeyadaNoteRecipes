@@ -1,5 +1,7 @@
 # Mapo Tofu
 
+![Mapo Tofu](images/cover.webp)
+
 Sichuan-style tofu and ground pork in a savory, spicy doubanjiang sauce, finished with the numbing aroma of Sichuan pepper.
 
 - Servings: 2
