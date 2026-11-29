@@ -35,6 +35,4 @@
 
 5. 대파와 청양고추를 넣고 2분 더 끓입니다. 간을 보고 감칠맛이 부족하면 미원 1/4작은술을 넣습니다. 너무 짜면 물을 조금 넣고 다시 한소끔 끓인 뒤 밥과 함께 냅니다.
 
-   ![5단계: 마무리](images/step-5.webp)
-
 The canonical data for this recipe is [recipe.json](recipe.json).

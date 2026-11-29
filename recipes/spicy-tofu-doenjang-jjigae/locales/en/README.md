@@ -35,6 +35,4 @@ A rich, spicy Korean BBQ restaurant-style soybean paste stew made with a 2:1 rat
 
 5. Add the green onion and hot green chili; simmer for 2 more minutes. Taste and add 1/4 tsp MSG if extra umami is desired. If too salty, add a little water and bring back to a boil. Serve with rice.
 
-   ![Step 5: Finish the stew](images/step-5.webp)
-
 The canonical data for this recipe is [recipe.json](recipe.json).
