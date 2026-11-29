@@ -1,0 +1,101 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "mapo-tofu",
+  "locale": "en",
+  "title": "Mapo Tofu",
+  "summary": "Sichuan-style tofu and ground pork in a savory, spicy doubanjiang sauce, finished with the numbing aroma of Sichuan pepper.",
+  "servings": 2,
+  "tags": [
+    "Main Side Dish",
+    "Chinese"
+  ],
+  "ingredients": [
+    {
+      "name": "Soft tofu",
+      "amount": "400g"
+    },
+    {
+      "name": "Ground pork",
+      "amount": "150g"
+    },
+    {
+      "name": "Scallion",
+      "amount": "1 stalk"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Minced ginger",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Doubanjiang (fermented chili bean paste)",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Douchi (fermented black soybeans)",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Soy sauce",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Water",
+      "amount": "200ml"
+    },
+    {
+      "name": "Cooking oil",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Potato starch",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Water for slurry",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Ground Sichuan pepper",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Water for blanching",
+      "amount": "1L"
+    },
+    {
+      "name": "Salt",
+      "amount": "1 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Cut 400g of tofu into 2cm cubes. Bring 1L of water with 1 tsp of salt to a boil, blanch the tofu for 2 minutes, then drain. Chop the scallion, separating the white and green parts, and finely chop 1 tsp of douchi."
+    },
+    {
+      "id": 2,
+      "description": "Heat 2 tbsp of oil in a pan over medium-high heat. Fry 150g of ground pork for 3–4 minutes, breaking it into small pieces."
+    },
+    {
+      "id": 3,
+      "description": "Reduce to medium-low heat. Add the scallion whites, 1 tbsp of minced garlic, 1 tsp of minced ginger, 2 tbsp of doubanjiang and the chopped douchi. Fry for 1–2 minutes until the oil turns red and the aromatics are fragrant."
+    },
+    {
+      "id": 4,
+      "description": "Add 200ml of water, 1 tsp of soy sauce and 1/2 tsp of sugar. Bring to a boil, then add the blanched tofu. Simmer over medium heat for 4–5 minutes, gently shaking the pan to avoid breaking the tofu."
+    },
+    {
+      "id": 5,
+      "description": "Mix 1 tbsp of potato starch with 2 tbsp of water. Gradually add the slurry and bring to a simmer until the sauce thickens. Make sure the pork is fully cooked, turn off the heat, and finish with 1/2 tsp of ground Sichuan pepper and the scallion greens. Serve."
+    }
+  ]
+}
