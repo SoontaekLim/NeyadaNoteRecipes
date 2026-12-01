@@ -1,0 +1,102 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "smoked-salmon-donburi",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Japanese Smoked Salmon Donburi",
+  "summary": "A Japanese-style rice bowl topped with smoked salmon, avocado, cucumber and nori, served with a wasabi soy sauce. Ready in about 15 minutes, excluding the time needed to cook the rice.",
+  "tags": [
+    "One-Dish Meal",
+    "Japanese"
+  ],
+  "ingredients": [
+    {
+      "name": "Warm cooked rice",
+      "amount": "400 g"
+    },
+    {
+      "name": "Smoked salmon",
+      "amount": "200 g"
+    },
+    {
+      "name": "Avocado",
+      "amount": "1"
+    },
+    {
+      "name": "Cucumber",
+      "amount": "80 g"
+    },
+    {
+      "name": "Scallion",
+      "amount": "1 stalk"
+    },
+    {
+      "name": "Roasted nori (seaweed)",
+      "amount": "1/2 sheet"
+    },
+    {
+      "name": "Toasted sesame seeds",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Rice vinegar",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Sugar (rice seasoning)",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/8 tsp"
+    },
+    {
+      "name": "Japanese soy sauce",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Lemon juice",
+      "amount": "2 tsp"
+    },
+    {
+      "name": "Water",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Wasabi",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Sugar (sauce)",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Mix 1 tbsp rice vinegar, 1 tsp sugar and 1/8 tsp salt, then add to 400 g warm cooked rice. Fold gently with a rice paddle and let cool until lukewarm."
+    },
+    {
+      "id": 2,
+      "description": "Remove the avocado pit and peel, then slice 5 mm thick. Cut the cucumber into thin matchsticks and finely slice the scallion."
+    },
+    {
+      "id": 3,
+      "description": "Separate 200 g ready-to-eat sliced smoked salmon into bite-sized pieces and gently pat away excess moisture with a paper towel if needed."
+    },
+    {
+      "id": 4,
+      "description": "Mix 1 tbsp Japanese soy sauce, 2 tsp lemon juice, 1 tbsp water, 1/2 tsp wasabi and 1/2 tsp sugar to make the sauce."
+    },
+    {
+      "id": 5,
+      "description": "Divide the rice between two bowls and arrange the smoked salmon, avocado and cucumber on top."
+    },
+    {
+      "id": 6,
+      "description": "Scatter thinly shredded nori, scallion and 1 tsp toasted sesame seeds over the bowls. Since smoked salmon is already salty, add the sauce a little at a time to taste and serve immediately."
+    }
+  ]
+}
