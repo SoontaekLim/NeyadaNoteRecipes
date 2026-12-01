@@ -1,0 +1,90 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "tteokguk",
+  "locale": "en",
+  "title": "Tteokguk (Korean Rice Cake Soup)",
+  "summary": "A classic Korean beef rice cake soup with a light brisket broth, chewy sliced rice cakes, egg ribbons, scallions and roasted seaweed. Ready in about 40 minutes.",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "tags": [
+    "Soup/Stew",
+    "Korean"
+  ],
+  "ingredients": [
+    {
+      "name": "Tteokguk-tteok (thinly sliced Korean rice cakes)",
+      "amount": "350g"
+    },
+    {
+      "name": "Beef brisket (yangji)",
+      "amount": "160g"
+    },
+    {
+      "name": "Water",
+      "amount": "1L"
+    },
+    {
+      "name": "Egg",
+      "amount": "1"
+    },
+    {
+      "name": "Scallions",
+      "amount": "30g"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Korean soup soy sauce (guk-ganjang)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Sesame oil",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Ground pepper",
+      "amount": "1/8 tsp"
+    },
+    {
+      "name": "Roasted gim (Korean seaweed)",
+      "amount": "2g"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Rinse the rice cakes in cold water, soak for 10 minutes, then drain in a sieve. If frozen, thaw in cold water until the slices separate. Pat the beef dry and slice across the grain into pieces 3–4 mm thick and about 3 cm long. Thinly slice the scallions."
+    },
+    {
+      "id": 2,
+      "description": "Heat 1 tsp sesame oil and the beef in a pot over medium heat for 2–3 minutes, until the outside is no longer red. Add 1 L water and bring to a boil over high heat. Skim off the foam, reduce to medium-low and simmer gently for 25 minutes."
+    },
+    {
+      "id": 3,
+      "description": "While the broth simmers, separate the egg white and yolk and beat each separately. Divide 1 tsp neutral cooking oil between the two batches in a small pan. Over low heat, cook each into a thin sheet until fully set. Let cool, then cut into ribbons about 3 mm wide. Thinly slice the roasted seaweed."
+    },
+    {
+      "id": 4,
+      "description": "Add 1 tbsp soup soy sauce and 1 tsp minced garlic to the broth and bring to a boil. Add the drained rice cakes and cook over medium heat for 4–6 minutes, stirring once or twice to prevent sticking. They are done when tender with no hard center."
+    },
+    {
+      "id": 5,
+      "description": "Add 20g scallions, 1/4 tsp salt and 1/8 tsp pepper and cook for 1 more minute. Add the salt gradually, adjusting to the saltiness of the broth. Turn off the heat before the rice cakes become overly soft."
+    },
+    {
+      "id": 6,
+      "description": "Divide the rice cakes, beef and broth between two bowls. Top with the egg ribbons, roasted seaweed and remaining 10g scallions. Serve immediately while hot."
+    }
+  ]
+}
