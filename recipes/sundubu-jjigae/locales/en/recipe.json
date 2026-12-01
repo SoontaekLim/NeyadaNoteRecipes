@@ -1,0 +1,94 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "sundubu-jjigae",
+  "locale": "en",
+  "title": "Sundubu-jjigae (Spicy Soft Tofu Stew)",
+  "summary": "A classic Korean stew with silky extra-soft tofu, ground pork and zucchini in a savory red chili broth, finished with an egg. Ready in about 25 minutes.",
+  "servings": 2,
+  "tags": [
+    "Soup/Stew",
+    "Korean"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Extra-soft tofu (sundubu)",
+      "amount": "400 g"
+    },
+    {
+      "name": "Ground pork",
+      "amount": "100 g"
+    },
+    {
+      "name": "Korean zucchini (or regular zucchini)",
+      "amount": "80 g"
+    },
+    {
+      "name": "Onion",
+      "amount": "60 g"
+    },
+    {
+      "name": "Green onion",
+      "amount": "40 g"
+    },
+    {
+      "name": "Egg",
+      "amount": "1"
+    },
+    {
+      "name": "Unsalted anchovy and kelp stock",
+      "amount": "350 ml"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Sesame oil",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Korean red pepper flakes (gochugaru)",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Korean soup soy sauce (guk-ganjang)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Anchovy fish sauce",
+      "amount": "1 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Dice the onion into 1 cm pieces and slice the zucchini into 5 mm half-moons. Thinly slice the 40 g of green onion, reserving 30 g for frying and 10 g for finishing. Open the tofu package."
+    },
+    {
+      "id": 2,
+      "description": "Heat 1 tbsp neutral oil and 1 tsp sesame oil in a pot over medium heat. Fry 30 g of green onion and the onion for 2 minutes. Add the 100 g ground pork and break it up with a spatula, frying for about 3 minutes until no pink remains on the surface."
+    },
+    {
+      "id": 3,
+      "description": "Reduce to low heat and stir in 1.5 tbsp gochugaru and 1 tbsp minced garlic for about 30 seconds. As soon as the oil turns red, before the pepper flakes burn, proceed to add the stock."
+    },
+    {
+      "id": 4,
+      "description": "Add 350 ml anchovy and kelp stock, 1 tbsp soup soy sauce and 1 tsp anchovy fish sauce. Bring to a boil over medium-high heat. Add the zucchini and simmer over medium heat for about 4 minutes until it begins to soften."
+    },
+    {
+      "id": 5,
+      "description": "Add the 400 g of extra-soft tofu and gently divide it into large 3–4 cm pieces with a spoon. Simmer over medium heat for 5–6 minutes until the tofu is hot throughout and the pork is fully cooked. Ground pork should reach at least 71°C internally."
+    },
+    {
+      "id": 6,
+      "description": "Crack in 1 egg and scatter the reserved 10 g of green onion over the stew. Simmer over low heat for another 2–3 minutes until the white is set, then turn off the heat. For a fully cooked yolk, cover and cook longer. Serve with rice, taking care not to crush the tofu."
+    }
+  ]
+}
