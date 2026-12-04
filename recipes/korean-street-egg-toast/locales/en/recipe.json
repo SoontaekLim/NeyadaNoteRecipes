@@ -1,0 +1,82 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "korean-street-egg-toast",
+  "locale": "en",
+  "title": "Korean Street-Style Egg Toast (Gilgeori Toast)",
+  "summary": "Old-fashioned Korean street toast with crisp buttered bread, a thick egg patty filled with cabbage, carrot and green onion, and a sweet-tangy finish of sugar and ketchup.",
+  "servings": 2,
+  "tags": [
+    "Korean",
+    "Snack/Dessert"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "White sandwich bread",
+      "amount": "4 slices"
+    },
+    {
+      "name": "Eggs",
+      "amount": "3"
+    },
+    {
+      "name": "Cabbage",
+      "amount": "100 g"
+    },
+    {
+      "name": "Carrot",
+      "amount": "30 g"
+    },
+    {
+      "name": "Green onion",
+      "amount": "15 g"
+    },
+    {
+      "name": "Unsalted butter",
+      "amount": "20 g"
+    },
+    {
+      "name": "Salt",
+      "amount": "1 g"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/8 tsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "2 tsp"
+    },
+    {
+      "name": "Tomato ketchup",
+      "amount": "2 tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Finely shred 100 g cabbage and 30 g carrot into 2–3 mm strips, and thinly slice 15 g green onion. Drain the washed vegetables thoroughly."
+    },
+    {
+      "id": 2,
+      "description": "Crack 3 eggs into a bowl and beat with 1 g salt and 1/8 tsp ground black pepper. Add all the prepared vegetables and mix evenly."
+    },
+    {
+      "id": 3,
+      "description": "Heat a frying pan over medium-low heat. Use 12 g butter in portions to toast the 4 bread slices on both sides for 1–2 minutes per side until golden, then transfer to a plate."
+    },
+    {
+      "id": 4,
+      "description": "Keep the same pan over medium-low heat and melt 4 g butter. Add half the egg and vegetable mixture, shaping it with a spatula into a square the size of a bread slice. Cook for 2–3 minutes. When the edges have set, flip and cook for another 2–3 minutes. Repeat with the remaining 4 g butter and mixture to make a second patty. Make sure both patties are fully cooked through."
+    },
+    {
+      "id": 5,
+      "description": "Place one egg patty on each of 2 toasted bread slices. Sprinkle each evenly with 1 tsp sugar, then squeeze 1 tbsp ketchup over each."
+    },
+    {
+      "id": 6,
+      "description": "Top each sandwich with one of the remaining 2 toasted bread slices and press gently. Cut in half for easier eating and serve immediately while still crisp."
+    }
+  ]
+}
