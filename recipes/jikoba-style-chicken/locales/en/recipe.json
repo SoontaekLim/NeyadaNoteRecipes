@@ -1,0 +1,106 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "jikoba-style-chicken",
+  "locale": "en",
+  "title": "Jikoba-Style Spicy Boneless Chicken",
+  "summary": "Pan-seared boneless chicken thighs and chewy rice cakes simmered in a sweet, spicy soy-based glaze. This home-style Jikoba-inspired dish takes about 30 minutes and is delicious with rice. It is a skillet adaptation, not the brand's proprietary recipe.",
+  "servings": 2,
+  "tags": [
+    "Main Dish",
+    "Korean"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs",
+      "amount": "600 g"
+    },
+    {
+      "name": "Tteokbokki rice cakes (Korean cylindrical rice cakes)",
+      "amount": "150 g"
+    },
+    {
+      "name": "Large green onion",
+      "amount": "1/2 stalk"
+    },
+    {
+      "name": "Cheongyang chili (Korean hot green chili)",
+      "amount": "1"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Soy sauce (Korean jin-ganjang)",
+      "amount": "3 tbsp"
+    },
+    {
+      "name": "Gochugaru (Korean chili flakes)",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Gochujang (Korean fermented chili paste)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Oyster sauce",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Korean starch syrup (mulyeot)",
+      "amount": "3 tbsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Ketchup",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "name": "Cooking wine",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Water",
+      "amount": "50 ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Pat the chicken thighs dry with paper towels, cut into 3–4 cm pieces and season with black pepper. If the rice cakes are firm, soak them in lukewarm water for 10 minutes and drain. Cut the green onion into 3 cm lengths and slice the chili diagonally."
+    },
+    {
+      "id": 2,
+      "description": "Mix the soy sauce, gochugaru, gochujang, oyster sauce, starch syrup, sugar, ketchup, garlic, cooking wine and 50 ml water to make the sauce."
+    },
+    {
+      "id": 3,
+      "description": "Heat the oil in a wide skillet over medium-high heat. Arrange the chicken in a single layer, sear for 4–5 minutes on one side, then flip and cook for another 3–4 minutes. Work in batches if necessary and remove excess rendered fat."
+    },
+    {
+      "id": 4,
+      "description": "Add the rice cakes and green onion and stir-fry over medium-high heat for 2 minutes."
+    },
+    {
+      "id": 5,
+      "description": "Add the sauce and chili, then simmer over medium heat for 5–7 minutes, stirring regularly. Cook until the rice cakes are tender and the chicken reaches an internal temperature of at least 74°C. Add a little extra water if the sauce reduces too quickly."
+    },
+    {
+      "id": 6,
+      "description": "Once the glaze thickens, increase the heat for about 30 seconds, stirring to prevent burning. Turn off the heat and plate. Leave a little sauce to enjoy with rice."
+    }
+  ]
+}
