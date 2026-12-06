@@ -1,0 +1,66 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "espresso-martini",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Espresso Martini",
+  "summary": "A classic chilled cocktail made by shaking vodka, coffee liqueur and freshly brewed espresso with ice. It has a rich coffee aroma, bittersweet flavor and a smooth layer of foam. Takes about 10 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Coffee liqueur (such as Kahlúa)",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Espresso",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Simple syrup",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "150 g"
+    },
+    {
+      "name": "Coffee beans",
+      "amount": "3 beans"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Chill one martini glass in the freezer for 5 minutes."
+    },
+    {
+      "id": 2,
+      "description": "Brew one shot of espresso (30 ml) and let it cool in a small cup for 2–3 minutes."
+    },
+    {
+      "id": 3,
+      "description": "Add 50 ml vodka, 30 ml coffee liqueur, 30 ml espresso, 10 ml simple syrup and 150 g ice to a cocktail shaker. For a less sweet drink, reduce the simple syrup to 5 ml."
+    },
+    {
+      "id": 4,
+      "description": "Seal the shaker firmly and shake vigorously for 15–20 seconds, until the outside is cold and a fine foam forms in the drink."
+    },
+    {
+      "id": 5,
+      "description": "Double-strain through a cocktail strainer and a fine-mesh sieve into the chilled martini glass. Do not add ice to the glass."
+    },
+    {
+      "id": 6,
+      "description": "Once the foam settles on top, garnish with three coffee beans and serve immediately."
+    }
+  ]
+}
