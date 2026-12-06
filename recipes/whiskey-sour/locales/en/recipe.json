@@ -1,0 +1,66 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "whiskey-sour",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Whiskey Sour",
+  "summary": "A classic sweet-and-sour cocktail of bourbon, lemon juice and simple syrup. Optional pasteurized egg white creates a silky foam. Takes about 5–10 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Bourbon whiskey",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Lemon juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Simple syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Pasteurized egg white (optional)",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "200 g"
+    },
+    {
+      "name": "Lemon slice",
+      "amount": "1 slice"
+    },
+    {
+      "name": "Cocktail cherry",
+      "amount": "1 cherry"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Add 50 g ice to a rocks glass. Prepare 25 ml freshly squeezed lemon juice."
+    },
+    {
+      "id": 2,
+      "description": "Add 45 ml bourbon, 25 ml lemon juice and 20 ml simple syrup to a shaker. For foam, add 15 ml pasteurized egg white and shake without ice for 15 seconds."
+    },
+    {
+      "id": 3,
+      "description": "Add the remaining 150 g ice to the shaker and shake vigorously for 15 seconds until cold."
+    },
+    {
+      "id": 4,
+      "description": "Double-strain through a cocktail strainer and fine-mesh sieve into the rocks glass over the ice."
+    },
+    {
+      "id": 5,
+      "description": "Garnish with one lemon slice and one cocktail cherry and serve immediately. Without egg white, the cocktail has a cleaner finish with little foam."
+    }
+  ]
+}
