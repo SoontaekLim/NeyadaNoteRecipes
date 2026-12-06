@@ -1,0 +1,106 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "andong-jjimdak",
+  "locale": "en",
+  "title": "Andong-style Jjimdak (Soy-Braised Chicken)",
+  "summary": "Korean chicken braised in a sweet and savory soy sauce with potatoes, carrots, onions, and glass noodles, with gentle heat from dried chilies and no gochujang.",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "tags": [
+    "Main Dish",
+    "Korean"
+  ],
+  "ingredients": [
+    {
+      "name": "Bone-in chicken (drumsticks or cut-up chicken)",
+      "amount": "600 g"
+    },
+    {
+      "name": "Potatoes",
+      "amount": "250 g"
+    },
+    {
+      "name": "Carrot",
+      "amount": "80 g"
+    },
+    {
+      "name": "Onion",
+      "amount": "1/2"
+    },
+    {
+      "name": "Green onion",
+      "amount": "1 stalk"
+    },
+    {
+      "name": "Dangmyeon (sweet potato starch glass noodles)",
+      "amount": "100 g"
+    },
+    {
+      "name": "Dried red chilies",
+      "amount": "2"
+    },
+    {
+      "name": "Water (for braising)",
+      "amount": "400 ml"
+    },
+    {
+      "name": "Korean soy sauce (jin-ganjang)",
+      "amount": "4 tbsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1 1/2 tbsp"
+    },
+    {
+      "name": "Starch syrup (mulyeot)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Cooking wine",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Minced ginger",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Sesame oil",
+      "amount": "1 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Soak 100 g glass noodles in lukewarm water for about 30 minutes until pliable, then drain. Follow the package soaking instructions if different. Cut the potatoes into 3 cm pieces and the carrot into 2 cm pieces. Thickly slice the onion, cut the green onion into 4 cm lengths, and halve the dried chilies. Separate any large chicken pieces at the joints and pat dry with paper towels."
+    },
+    {
+      "id": 2,
+      "description": "Mix 4 tbsp soy sauce, 1 1/2 tbsp sugar, 1 tbsp starch syrup, 2 tbsp cooking wine, 1 tbsp minced garlic, 1/2 tsp minced ginger, 1/4 tsp black pepper, and 350 ml water to make the sauce. Reserve the remaining 50 ml water for the noodles."
+    },
+    {
+      "id": 3,
+      "description": "Place the chicken, sauce, and 2 dried chilies in a wide, deep pot and bring to a boil over high heat. Skim off any foam, reduce to medium heat, and simmer with the lid slightly ajar for 12 minutes, turning the chicken once. Remove the chili seeds for a milder dish."
+    },
+    {
+      "id": 4,
+      "description": "Add the potatoes and carrot and simmer over medium heat with the lid slightly ajar for another 13–15 minutes, spooning sauce over the ingredients occasionally. Cook until a chopstick slides into the potatoes and the thickest part of the chicken reaches at least 74°C internally, measured away from the bone. Extend the cooking time if needed."
+    },
+    {
+      "id": 5,
+      "description": "Add the onion and reserved 50 ml water and simmer over medium heat for 2 minutes. Add the soaked noodles, submerge them in the sauce, and simmer uncovered for 5–7 minutes. Stir gently to prevent sticking and cook until the noodles are translucent and tender. Reduce the heat if the liquid evaporates too quickly."
+    },
+    {
+      "id": 6,
+      "description": "Add the green onion and simmer for 1 more minute. When the sauce coats the ingredients with a glossy finish and a shallow pool remains in the pot, turn off the heat, stir in 1 tsp sesame oil, and serve immediately. The noodles continue absorbing the sauce, so enjoy the dish right away."
+    }
+  ]
+}
