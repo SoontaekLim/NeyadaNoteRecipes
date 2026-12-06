@@ -1,0 +1,54 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "moscow-mule",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "ko-KR",
+  "title": "모스코 뮬",
+  "summary": "보드카에 진저비어와 라임을 더하는 청량한 칵테일로, 생강의 알싸한 풍미가 특징입니다. 약 5분 소요됩니다.",
+  "tags": [
+    "주류",
+    "칵테일"
+  ],
+  "ingredients": [
+    {
+      "name": "보드카",
+      "amount": "45ml"
+    },
+    {
+      "name": "진저비어 (무알코올 탄산음료)",
+      "amount": "120ml"
+    },
+    {
+      "name": "라임즙",
+      "amount": "10ml"
+    },
+    {
+      "name": "얼음",
+      "amount": "150g"
+    },
+    {
+      "name": "라임 웨지",
+      "amount": "1조각"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "식품용 안감이 있는 구리 머그 또는 하이볼 잔에 얼음 150g을 채웁니다."
+    },
+    {
+      "id": 2,
+      "description": "보드카 45ml와 갓 짠 라임즙 10ml를 넣습니다."
+    },
+    {
+      "id": 3,
+      "description": "차가운 진저비어 120ml를 붓고 가볍게 1–2번 저어 섞습니다. 생강 향이 강한 진저비어를 사용하면 특유의 맛이 잘 살아납니다."
+    },
+    {
+      "id": 4,
+      "description": "라임 웨지 1조각을 올리고 바로 제공합니다."
+    }
+  ]
+}

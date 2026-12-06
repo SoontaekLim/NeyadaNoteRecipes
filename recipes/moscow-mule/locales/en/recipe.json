@@ -1,0 +1,54 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "moscow-mule",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Moscow Mule",
+  "summary": "A refreshing vodka cocktail with ginger beer and lime, known for its lively ginger kick. Takes about 5 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "45 ml"
+    },
+    {
+      "name": "Ginger beer (nonalcoholic soda)",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Lime juice",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "150 g"
+    },
+    {
+      "name": "Lime wedge",
+      "amount": "1 wedge"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Fill a food-safe lined copper mug or highball glass with 150 g ice."
+    },
+    {
+      "id": 2,
+      "description": "Add 45 ml vodka and 10 ml freshly squeezed lime juice."
+    },
+    {
+      "id": 3,
+      "description": "Add 120 ml chilled ginger beer and stir gently once or twice. A strongly flavored ginger beer gives the drink its characteristic kick."
+    },
+    {
+      "id": 4,
+      "description": "Garnish with one lime wedge and serve immediately."
+    }
+  ]
+}
