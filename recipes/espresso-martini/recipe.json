@@ -2,7 +2,7 @@
   "format": "neyadanote.recipe",
   "schemaVersion": 1,
   "id": "espresso-martini",
-  "servings": 2,
+  "servings": 1,
   "coverImage": "images/cover.webp",
   "locale": "ko-KR",
   "title": "에스프레소 마티니",
@@ -14,41 +14,41 @@
   "ingredients": [
     {
       "name": "보드카",
-      "amount": "100ml"
+      "amount": "50ml"
     },
     {
       "name": "커피 리큐르 (깔루아 등)",
-      "amount": "60ml"
+      "amount": "30ml"
     },
     {
       "name": "에스프레소",
-      "amount": "60ml"
+      "amount": "30ml"
     },
     {
       "name": "설탕 시럽",
-      "amount": "20ml"
+      "amount": "10ml"
     },
     {
       "name": "얼음",
-      "amount": "300g"
+      "amount": "150g"
     },
     {
       "name": "커피 원두",
-      "amount": "6알"
+      "amount": "3알"
     }
   ],
   "steps": [
     {
       "id": 1,
-      "description": "마티니 잔 2개를 냉동실에 5분간 넣어 차갑게 준비합니다."
+      "description": "마티니 잔 1개를 냉동실에 5분간 넣어 차갑게 준비합니다."
     },
     {
       "id": 2,
-      "description": "에스프레소를 2샷(총 60ml) 추출하고 작은 컵에서 2–3분간 식힙니다."
+      "description": "에스프레소 1샷(30ml)을 추출하고 작은 컵에서 2–3분간 식힙니다."
     },
     {
       "id": 3,
-      "description": "넉넉한 칵테일 셰이커에 보드카 100ml, 커피 리큐르 60ml, 에스프레소 60ml, 설탕 시럽 20ml와 얼음 300g을 넣습니다. 덜 달게 즐기려면 설탕 시럽을 10ml로 줄입니다. 셰이커가 작으면 재료를 반씩 나누어 한 잔씩 만듭니다."
+      "description": "칵테일 셰이커에 보드카 50ml, 커피 리큐르 30ml, 에스프레소 30ml, 설탕 시럽 10ml와 얼음 150g을 넣습니다. 덜 달게 즐기려면 설탕 시럽을 5ml로 줄입니다."
     },
     {
       "id": 4,
@@ -56,11 +56,11 @@
     },
     {
       "id": 5,
-      "description": "스트레이너와 고운 체를 이용해 차가운 잔 2개에 균등하게 걸러 담습니다. 잔에는 얼음을 넣지 않습니다."
+      "description": "스트레이너와 고운 체를 이용해 차가운 마티니 잔에 걸러 담습니다. 잔에는 얼음을 넣지 않습니다."
     },
     {
       "id": 6,
-      "description": "거품이 표면에 자리 잡으면 커피 원두를 각각 3알씩 올려 바로 제공합니다."
+      "description": "거품이 표면에 자리 잡으면 커피 원두 3알을 올려 바로 제공합니다."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "format": "neyadanote.recipe",
   "schemaVersion": 1,
   "id": "espresso-martini",
-  "servings": 2,
+  "servings": 1,
   "coverImage": "images/cover.webp",
   "locale": "en",
   "title": "Espresso Martini",
@@ -14,41 +14,41 @@
   "ingredients": [
     {
       "name": "Vodka",
-      "amount": "100 ml"
+      "amount": "50 ml"
     },
     {
       "name": "Coffee liqueur (such as Kahlúa)",
-      "amount": "60 ml"
+      "amount": "30 ml"
     },
     {
       "name": "Espresso",
-      "amount": "60 ml"
+      "amount": "30 ml"
     },
     {
       "name": "Simple syrup",
-      "amount": "20 ml"
+      "amount": "10 ml"
     },
     {
       "name": "Ice",
-      "amount": "300 g"
+      "amount": "150 g"
     },
     {
       "name": "Coffee beans",
-      "amount": "6 beans"
+      "amount": "3 beans"
     }
   ],
   "steps": [
     {
       "id": 1,
-      "description": "Chill two martini glasses in the freezer for 5 minutes."
+      "description": "Chill one martini glass in the freezer for 5 minutes."
     },
     {
       "id": 2,
-      "description": "Brew two shots of espresso (60 ml total) and let them cool in a small cup for 2–3 minutes."
+      "description": "Brew one shot of espresso (30 ml) and let it cool in a small cup for 2–3 minutes."
     },
     {
       "id": 3,
-      "description": "Add 100 ml vodka, 60 ml coffee liqueur, 60 ml espresso, 20 ml simple syrup and 300 g ice to a large cocktail shaker. For a less sweet drink, reduce the simple syrup to 10 ml. If your shaker is small, divide the ingredients in half and make one drink at a time."
+      "description": "Add 50 ml vodka, 30 ml coffee liqueur, 30 ml espresso, 10 ml simple syrup and 150 g ice to a cocktail shaker. For a less sweet drink, reduce the simple syrup to 5 ml."
     },
     {
       "id": 4,
@@ -56,11 +56,11 @@
     },
     {
       "id": 5,
-      "description": "Double-strain through a cocktail strainer and a fine-mesh sieve, dividing the drink evenly between the two chilled glasses. Do not add ice to the glasses."
+      "description": "Double-strain through a cocktail strainer and a fine-mesh sieve into the chilled martini glass. Do not add ice to the glass."
     },
     {
       "id": 6,
-      "description": "Once the foam settles on top, garnish each glass with three coffee beans and serve immediately."
+      "description": "Once the foam settles on top, garnish with three coffee beans and serve immediately."
     }
   ]
 }
