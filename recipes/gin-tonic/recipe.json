@@ -1,0 +1,54 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "gin-tonic",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "ko-KR",
+  "title": "진토닉",
+  "summary": "진의 허브 향과 토닉워터의 쌉싸름한 탄산, 라임의 산미를 즐기는 간단한 칵테일입니다. 약 5분 소요됩니다.",
+  "tags": [
+    "주류",
+    "칵테일"
+  ],
+  "ingredients": [
+    {
+      "name": "진",
+      "amount": "50ml"
+    },
+    {
+      "name": "토닉워터",
+      "amount": "150ml"
+    },
+    {
+      "name": "얼음",
+      "amount": "150g"
+    },
+    {
+      "name": "라임 웨지",
+      "amount": "1조각"
+    },
+    {
+      "name": "로즈메리 (선택)",
+      "amount": "1줄기"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "하이볼 잔에 얼음 150g을 채우고 토닉워터를 미리 차갑게 준비합니다."
+    },
+    {
+      "id": 2,
+      "description": "진 50ml를 얼음 위에 붓습니다."
+    },
+    {
+      "id": 3,
+      "description": "토닉워터 150ml를 잔 안쪽을 따라 천천히 붓고 바 스푼으로 1–2번 가볍게 섞습니다."
+    },
+    {
+      "id": 4,
+      "description": "라임 웨지 1조각을 가볍게 짜서 잔에 넣습니다. 원하면 로즈메리 1줄기를 장식으로 더하고 바로 제공합니다."
+    }
+  ]
+}

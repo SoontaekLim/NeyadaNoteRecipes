@@ -1,0 +1,54 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "gin-tonic",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Gin & Tonic",
+  "summary": "A simple, sparkling cocktail combining the botanical aromas of gin, bittersweet tonic water and bright lime. Takes about 5 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Tonic water",
+      "amount": "150 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "150 g"
+    },
+    {
+      "name": "Lime wedge",
+      "amount": "1 wedge"
+    },
+    {
+      "name": "Rosemary (optional)",
+      "amount": "1 sprig"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Fill a highball glass with 150 g ice and chill the tonic water beforehand."
+    },
+    {
+      "id": 2,
+      "description": "Pour 50 ml gin over the ice."
+    },
+    {
+      "id": 3,
+      "description": "Slowly pour 150 ml tonic water down the inside of the glass and stir gently once or twice with a bar spoon."
+    },
+    {
+      "id": 4,
+      "description": "Gently squeeze one lime wedge into the glass and drop it in. If desired, garnish with one rosemary sprig and serve immediately."
+    }
+  ]
+}
