@@ -1,0 +1,70 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "mojito",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Mojito",
+  "summary": "A refreshing Cuban cocktail combining white rum, fresh mint, lime and soda water. Takes about 5–10 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "White rum",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Lime juice",
+      "amount": "25 ml"
+    },
+    {
+      "name": "Simple syrup",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Mint leaves",
+      "amount": "8 leaves"
+    },
+    {
+      "name": "Mint sprig",
+      "amount": "1 sprig"
+    },
+    {
+      "name": "Soda water",
+      "amount": "80 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "150 g"
+    },
+    {
+      "name": "Lime wedges",
+      "amount": "2 wedges"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Add eight mint leaves, 25 ml lime juice and 15 ml simple syrup to a highball glass."
+    },
+    {
+      "id": 2,
+      "description": "Gently press the mint two or three times with a muddler or spoon to release its aroma. Do not shred or crush the leaves."
+    },
+    {
+      "id": 3,
+      "description": "Add 50 ml white rum and 150 g ice and stir gently."
+    },
+    {
+      "id": 4,
+      "description": "Pour in 80 ml chilled soda water and gently lift the mixture once or twice with a bar spoon."
+    },
+    {
+      "id": 5,
+      "description": "Add two lime wedges to the glass, lightly clap one mint sprig to release its aroma, garnish and serve immediately."
+    }
+  ]
+}
