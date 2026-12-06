@@ -1,0 +1,54 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "negroni",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Negroni",
+  "summary": "A classic Italian cocktail combining equal parts gin, Campari and sweet vermouth. Rich and bittersweet, it takes about 5 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Gin",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Campari",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Sweet red vermouth",
+      "amount": "30 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "120 g"
+    },
+    {
+      "name": "Orange peel",
+      "amount": "1 strip"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Fill a rocks glass with 120 g ice. Use large ice cubes if available."
+    },
+    {
+      "id": 2,
+      "description": "Pour in 30 ml gin, 30 ml Campari and 30 ml sweet red vermouth."
+    },
+    {
+      "id": 3,
+      "description": "Stir with a bar spoon for 15–20 seconds to chill the drink and allow a little ice to melt for balance."
+    },
+    {
+      "id": 4,
+      "description": "Twist one strip of orange peel over the glass to release its oils, drop it in and serve."
+    }
+  ]
+}
