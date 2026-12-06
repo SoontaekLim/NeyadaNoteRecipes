@@ -1,0 +1,66 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "espresso-martini",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Espresso Martini",
+  "summary": "A classic chilled cocktail made by shaking vodka, coffee liqueur and freshly brewed espresso with ice. It has a rich coffee aroma, bittersweet flavor and a smooth layer of foam. Takes about 10 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Coffee liqueur (such as Kahlúa)",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Espresso",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Simple syrup",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Ice",
+      "amount": "300 g"
+    },
+    {
+      "name": "Coffee beans",
+      "amount": "6 beans"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Chill two martini glasses in the freezer for 5 minutes."
+    },
+    {
+      "id": 2,
+      "description": "Brew two shots of espresso (60 ml total) and let them cool in a small cup for 2–3 minutes."
+    },
+    {
+      "id": 3,
+      "description": "Add 100 ml vodka, 60 ml coffee liqueur, 60 ml espresso, 20 ml simple syrup and 300 g ice to a large cocktail shaker. For a less sweet drink, reduce the simple syrup to 10 ml. If your shaker is small, divide the ingredients in half and make one drink at a time."
+    },
+    {
+      "id": 4,
+      "description": "Seal the shaker firmly and shake vigorously for 15–20 seconds, until the outside is cold and a fine foam forms in the drink."
+    },
+    {
+      "id": 5,
+      "description": "Double-strain through a cocktail strainer and a fine-mesh sieve, dividing the drink evenly between the two chilled glasses. Do not add ice to the glasses."
+    },
+    {
+      "id": 6,
+      "description": "Once the foam settles on top, garnish each glass with three coffee beans and serve immediately."
+    }
+  ]
+}
