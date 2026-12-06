@@ -1,0 +1,54 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "aperol-spritz",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "ko-KR",
+  "title": "아페롤 스프리츠",
+  "summary": "프로세코와 아페롤, 탄산수를 3:2:1로 섞는 상큼하고 쌉싸름한 이탈리아 칵테일입니다. 약 5분 소요됩니다.",
+  "tags": [
+    "주류",
+    "칵테일"
+  ],
+  "ingredients": [
+    {
+      "name": "프로세코",
+      "amount": "90ml"
+    },
+    {
+      "name": "아페롤",
+      "amount": "60ml"
+    },
+    {
+      "name": "탄산수",
+      "amount": "30ml"
+    },
+    {
+      "name": "얼음",
+      "amount": "150g"
+    },
+    {
+      "name": "오렌지 슬라이스",
+      "amount": "1장"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "큰 와인 잔에 얼음 150g을 채웁니다. 프로세코와 탄산수는 미리 차갑게 준비합니다."
+    },
+    {
+      "id": 2,
+      "description": "프로세코 90ml를 먼저 붓고 아페롤 60ml를 넣습니다."
+    },
+    {
+      "id": 3,
+      "description": "탄산수 30ml를 붓고 바 스푼으로 아래에서 위로 1–2번 가볍게 저어 섞습니다. 탄산이 빠지지 않도록 오래 젓지 않습니다."
+    },
+    {
+      "id": 4,
+      "description": "오렌지 슬라이스 1장을 넣고 바로 제공합니다."
+    }
+  ]
+}
