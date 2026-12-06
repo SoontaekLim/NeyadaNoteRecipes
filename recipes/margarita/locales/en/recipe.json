@@ -1,0 +1,58 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "margarita",
+  "servings": 1,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Margarita",
+  "summary": "A bright, tangy classic cocktail combining blanco tequila, orange liqueur and lime juice, served with a salted rim. Takes about 5 minutes.",
+  "tags": [
+    "Alcoholic Beverages",
+    "Cocktails"
+  ],
+  "ingredients": [
+    {
+      "name": "Blanco tequila",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Triple sec (orange liqueur)",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Lime juice",
+      "amount": "15 ml"
+    },
+    {
+      "name": "Lime wedge",
+      "amount": "1 wedge"
+    },
+    {
+      "name": "Salt",
+      "amount": "5 g"
+    },
+    {
+      "name": "Ice",
+      "amount": "150 g"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Moisten the rim of a chilled margarita or coupe glass with one lime wedge. Spread 5 g salt on a small plate and lightly dip the rim in it. Discard unused salt."
+    },
+    {
+      "id": 2,
+      "description": "Add 50 ml blanco tequila, 20 ml triple sec, 15 ml freshly squeezed lime juice and 150 g ice to a shaker."
+    },
+    {
+      "id": 3,
+      "description": "Seal the shaker and shake vigorously for 12–15 seconds until cold."
+    },
+    {
+      "id": 4,
+      "description": "Double-strain through a cocktail strainer and fine-mesh sieve into the prepared glass without disturbing the salt rim. Serve without ice and garnish with the lime wedge used earlier."
+    }
+  ]
+}
