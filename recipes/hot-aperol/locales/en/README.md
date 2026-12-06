@@ -5,7 +5,7 @@
 A warming winter drink made with dry white wine, clear apple juice, Aperol and orange. Adapted from the basic proportions of Dr. Oetker Austria's recipe for two glasses, it combines fruity aromas and bittersweet flavor without added spices or syrup. Takes about 10 minutes.
 
 - Servings: 2
-- Category: Snacks/Desserts
+- Category: Alcoholic Beverages, Cocktails
 
 ## Ingredients
 
