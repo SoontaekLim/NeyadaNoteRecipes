@@ -1,0 +1,90 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "pork-belly-bossam",
+  "locale": "en",
+  "title": "Pork Belly Bossam (Korean Boiled Pork Wraps)",
+  "summary": "A Korean dish of tender, juicy pork belly gently simmered in broth with fermented soybean paste and aromatic vegetables, served with napa cabbage kimchi, lettuce and salted fermented shrimp.",
+  "tags": [
+    "Main Dish",
+    "Korean"
+  ],
+  "ingredients": [
+    {
+      "name": "Boneless skinless pork belly (whole slab)",
+      "amount": "500 g"
+    },
+    {
+      "name": "Water",
+      "amount": "1.5 L"
+    },
+    {
+      "name": "Doenjang (Korean fermented soybean paste)",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Onion",
+      "amount": "1/2"
+    },
+    {
+      "name": "Large green onion",
+      "amount": "1 stalk"
+    },
+    {
+      "name": "Garlic",
+      "amount": "6 cloves"
+    },
+    {
+      "name": "Ginger",
+      "amount": "10 g"
+    },
+    {
+      "name": "Whole black peppercorns",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Cooking rice wine",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Napa cabbage kimchi",
+      "amount": "150 g"
+    },
+    {
+      "name": "Lettuce",
+      "amount": "80 g"
+    },
+    {
+      "name": "Saeujeot (salted fermented shrimp)",
+      "amount": "1 tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Pat 500 g of pork belly dry with paper towels. Roughly chop half an onion and cut one large green onion into 5 cm pieces. Lightly crush 6 garlic cloves and thinly slice 10 g of ginger."
+    },
+    {
+      "id": 2,
+      "description": "In a pot just large enough to submerge the pork belly, combine 1.5 L water, 2 tbsp doenjang, the onion, green onion, garlic, ginger, 1 tsp peppercorns and 2 tbsp cooking rice wine. Stir to dissolve the doenjang and bring to a boil over high heat."
+    },
+    {
+      "id": 3,
+      "description": "Add the whole pork belly to the boiling broth and keep the heat high until it returns to a boil. Skim off any foam, reduce to medium-low heat, and gently simmer for 50–65 minutes with the lid slightly ajar. Turn the pork once halfway through if it is not fully submerged."
+    },
+    {
+      "id": 4,
+      "description": "Insert a skewer into the thickest part; it should slide in with little resistance. Aim for an internal temperature of 85–90°C. If the pork is still tough, simmer for another 5–10 minutes over medium-low heat."
+    },
+    {
+      "id": 5,
+      "description": "Turn off the heat and rest the pork in the cooking broth for 10 minutes before removing it. Let it cool for another 5 minutes, then slice across the grain into 5–7 mm slices."
+    },
+    {
+      "id": 6,
+      "description": "Wash and drain 80 g of lettuce and cut 150 g of napa cabbage kimchi into bite-sized pieces. Arrange the warm pork slices on a plate and serve with the lettuce, kimchi and 1 tbsp saeujeot."
+    }
+  ],
+  "servings": 2,
+  "coverImage": "images/cover.webp"
+}
