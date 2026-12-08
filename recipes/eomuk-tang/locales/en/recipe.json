@@ -1,0 +1,86 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "eomuk-tang",
+  "locale": "en",
+  "title": "Eomuk-tang (Korean Fish Cake Soup)",
+  "summary": "A comforting Korean fish cake soup with clear dried anchovy and kelp broth, tender radish, scallions and a touch of green chili. Ready in about 35 minutes.",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "tags": [
+    "Soup/Stew",
+    "Korean"
+  ],
+  "ingredients": [
+    {
+      "name": "Flat eomuk (Korean fish cake sheets)",
+      "amount": "300g"
+    },
+    {
+      "name": "Korean radish (or daikon)",
+      "amount": "200g"
+    },
+    {
+      "name": "Water",
+      "amount": "1L"
+    },
+    {
+      "name": "Dried anchovies for stock",
+      "amount": "15g"
+    },
+    {
+      "name": "Dried dasima (kelp)",
+      "amount": "5g"
+    },
+    {
+      "name": "Scallions",
+      "amount": "40g"
+    },
+    {
+      "name": "Cheongyang chili (hot green chili)",
+      "amount": "1"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Guk-ganjang (Korean soup soy sauce)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/8 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Slice 200g Korean radish into bite-sized pieces 5 mm thick and cut 300g fish cakes into 3–4 cm pieces. Thaw frozen fish cakes in the refrigerator before using. Thinly slice 40g scallions and 1 green chili."
+    },
+    {
+      "id": 2,
+      "description": "Remove the guts from 15g dried anchovies. Place 1L water, the anchovies and 5g kelp in a pot and heat over medium heat. Remove the kelp just before boiling, then simmer gently over medium-low heat for 10 minutes and remove the anchovies."
+    },
+    {
+      "id": 3,
+      "description": "Add the radish to the broth and cook over medium heat for 8–10 minutes, until translucent and easily pierced with a chopstick."
+    },
+    {
+      "id": 4,
+      "description": "Add the fish cakes, 1 tbsp soup soy sauce and 1 tsp minced garlic. Cook over medium heat for 5–7 minutes, until the fish cakes are hot throughout and tender without becoming overly soft."
+    },
+    {
+      "id": 5,
+      "description": "Add the 40g scallions and 1 green chili and cook for 2 more minutes. Add 1/8 tsp black pepper, then gradually season with up to 1/4 tsp salt to taste. Omit the chili for a mild soup."
+    },
+    {
+      "id": 6,
+      "description": "Turn off the heat and divide the fish cakes, radish and broth evenly between two bowls. Serve immediately while hot."
+    }
+  ]
+}
