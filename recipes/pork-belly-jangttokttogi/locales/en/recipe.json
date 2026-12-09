@@ -1,0 +1,86 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "pork-belly-jangttokttogi",
+  "locale": "en",
+  "title": "Lim Sung-geun’s Pork Belly Jangttokttogi",
+  "summary": "A Korean soy-glazed pork belly dish adapted from chef Lim Sung-geun’s jangttokttogi. Brown sugar and water reduce with the rendered pork fat before soy sauce, honey and tuna extract seasoning create a sweet-savory glaze. Hot green chilies and sesame oil finish this rice-friendly side dish in about 15 minutes, including preparation.",
+  "servings": 2,
+  "tags": [
+    "Side Dish",
+    "Korean"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Pork belly",
+      "amount": "450 g"
+    },
+    {
+      "name": "Cooking rice wine",
+      "amount": "20 g"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "2 pinches"
+    },
+    {
+      "name": "Water",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Dark brown sugar",
+      "amount": "10 g"
+    },
+    {
+      "name": "Regular soy sauce (jin-ganjang)",
+      "amount": "20 g"
+    },
+    {
+      "name": "Honey",
+      "amount": "20 g"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "10 g"
+    },
+    {
+      "name": "White part of Korean green onion (or scallions)",
+      "amount": "20 g"
+    },
+    {
+      "name": "Korean tuna extract seasoning (chamchi-aek)",
+      "amount": "10 g"
+    },
+    {
+      "name": "Cheongyang chilies (hot green chilies)",
+      "amount": "2"
+    },
+    {
+      "name": "Toasted sesame oil",
+      "amount": "10 g"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Use pork belly slices about 1 cm thick and cut them into 3–4 cm lengths. Finely chop 20 g of the white part of the green onion and 2 green chilies, and prepare 10 g of minced garlic."
+    },
+    {
+      "id": 2,
+      "description": "Heat a wide skillet over medium heat without adding oil. Add 450 g pork belly, 20 g cooking rice wine and 2 pinches of pepper. Cook for 3–4 minutes, turning the pieces, until the outside loses its pink color and some fat renders. Spoon off excess fat if necessary."
+    },
+    {
+      "id": 3,
+      "description": "Add 50 ml water and 10 g dark brown sugar, stirring to dissolve the sugar. Simmer over medium heat for 1–2 minutes until the liquid reduces slightly and the pork starts to look glossy."
+    },
+    {
+      "id": 4,
+      "description": "Stir in 20 g soy sauce, 20 g honey, 10 g minced garlic, 20 g chopped green onion and 10 g tuna extract seasoning. Simmer over medium heat for 3–4 minutes, stirring, until the pork is cooked through and the thickened sauce lightly coats the pieces. Reduce the heat if the glaze reduces too quickly."
+    },
+    {
+      "id": 5,
+      "description": "When only a little sauce remains, add the 2 chopped green chilies and toss for about 30 seconds. Add 10 g toasted sesame oil and stir over low heat for another 30 seconds, then turn off the heat. Serve when the pork is evenly coated with a glossy glaze."
+    }
+  ]
+}
