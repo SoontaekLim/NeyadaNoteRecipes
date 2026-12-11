@@ -1,0 +1,86 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "napolitan",
+  "locale": "en",
+  "title": "Napolitan (Japanese Ketchup Spaghetti)",
+  "summary": "A Japanese café-style pasta with Vienna-style sausages, onion, green bell pepper and spaghetti tossed in a ketchup sauce and finished with butter. Frying the ketchup before adding the noodles mellows its acidity and coats the tender pasta in a sweet, savory sauce. Ready in about 25 minutes.",
+  "servings": 2,
+  "tags": [
+    "Noodles/Pasta",
+    "Japanese"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Dried spaghetti",
+      "amount": "200 g"
+    },
+    {
+      "name": "Vienna-style sausages (fully cooked)",
+      "amount": "120 g"
+    },
+    {
+      "name": "Onion",
+      "amount": "100 g"
+    },
+    {
+      "name": "Green bell pepper",
+      "amount": "80 g"
+    },
+    {
+      "name": "Tomato ketchup",
+      "amount": "100 g"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "amount": "2 tsp"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Unsalted butter",
+      "amount": "15 g"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/8 tsp"
+    },
+    {
+      "name": "Water (for boiling pasta)",
+      "amount": "2 L"
+    },
+    {
+      "name": "Salt (for boiling pasta)",
+      "amount": "15 g"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Slice 100 g onion and 80 g seeded green bell pepper into 5 mm strips. Cut 120 g fully cooked sausages diagonally into 5 mm slices."
+    },
+    {
+      "id": 2,
+      "description": "Bring 2 L water and 15 g salt to a boil. Cook 200 g spaghetti for the package's recommended time until slightly softer than al dente. Reserve 30 ml pasta water and drain the spaghetti."
+    },
+    {
+      "id": 3,
+      "description": "Heat 1 tsp oil and 5 g butter in a wide skillet over medium heat. Fry the sausages for 2 minutes until the cut surfaces are lightly browned, then add the onion for 2 minutes and the bell pepper for 1 more minute."
+    },
+    {
+      "id": 4,
+      "description": "Push the ingredients to one side and add 100 g ketchup and 2 tsp Worcestershire sauce to the empty space. Stir over medium-low heat for 1–2 minutes to mellow the ketchup's sharp acidity, then mix with the other ingredients when the sauce thickens slightly."
+    },
+    {
+      "id": 5,
+      "description": "Add the drained spaghetti and reserved 30 ml pasta water. Toss over medium heat for 1–2 minutes until the sauce coats all the noodles evenly and no watery sauce pools in the skillet."
+    },
+    {
+      "id": 6,
+      "description": "Turn off the heat, add the remaining 10 g butter and 1/8 tsp black pepper, and toss until the butter melts. Divide between two plates and serve warm."
+    }
+  ]
+}
