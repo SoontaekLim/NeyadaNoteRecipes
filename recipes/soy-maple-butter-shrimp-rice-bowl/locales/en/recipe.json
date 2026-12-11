@@ -1,0 +1,81 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "soy-maple-butter-shrimp-rice-bowl",
+  "locale": "en",
+  "title": "Soy Sauce Maple Butter Shrimp Rice Bowl (Sung Si Kyung Style)",
+  "summary": "Golden shrimp coated with minced garlic, butter, soy sauce and maple syrup, served over rice with crisp garlic chips and scallions. Adapted from Sung Si Kyung's cooking method for two servings, ready in about 20 minutes.",
+  "servings": 2,
+  "tags": [
+    "One-Dish Meal"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Warm cooked rice",
+      "amount": "400 g"
+    },
+    {
+      "name": "Raw shrimp, peeled and deveined",
+      "amount": "300 g"
+    },
+    {
+      "name": "Garlic cloves",
+      "amount": "6 (about 25 g)"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Olive oil",
+      "amount": "1 1/2 tbsp"
+    },
+    {
+      "name": "Unsalted butter",
+      "amount": "25 g"
+    },
+    {
+      "name": "Korean-style brewed soy sauce (jin-ganjang)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Maple syrup",
+      "amount": "1 1/2 tbsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/8 tsp"
+    },
+    {
+      "name": "Scallions",
+      "amount": "15 g"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "If using frozen shrimp, thaw in the refrigerator and pat thoroughly dry with paper towels. Slice the 6 garlic cloves about 2 mm thick and finely slice the scallions. Have 400 g of warm cooked rice ready."
+    },
+    {
+      "id": 2,
+      "description": "Add 1 tbsp olive oil and the sliced garlic to a pan. Cook over medium-low heat for 2–3 minutes, stirring until pale golden. Remove only the garlic chips before they turn brown, as residual heat will darken them. Keep the garlic-infused oil in the pan."
+    },
+    {
+      "id": 3,
+      "description": "Add the remaining 1/2 tbsp olive oil to the pan and heat over medium-high heat. Arrange the shrimp in a single layer, sprinkle with 1/8 tsp salt, and sear for 1–2 minutes on the first side and about 1 minute on the second."
+    },
+    {
+      "id": 4,
+      "description": "Reduce the heat to medium-low and add 1 tbsp minced garlic and 25 g butter. Stir for 30–60 seconds as the butter melts and the garlic becomes fragrant, without burning the garlic."
+    },
+    {
+      "id": 5,
+      "description": "Add 1 tbsp soy sauce and 1 1/2 tbsp maple syrup. Scrape the garlic from the bottom of the pan and stir for about 30–60 seconds to reduce the sauce slightly. Turn off the heat once the shrimp are opaque throughout and reach an internal temperature of 63°C. Do not reduce the sauce too far."
+    },
+    {
+      "id": 6,
+      "description": "Divide the rice between two bowls, 200 g per bowl. Divide the shrimp and all the pan sauce evenly over the rice. Top each bowl with half the garlic chips and scallions, and serve immediately, mixing before eating."
+    }
+  ]
+}
