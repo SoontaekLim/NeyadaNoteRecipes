@@ -1,0 +1,82 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "basil-mentaiko-pasta",
+  "locale": "en",
+  "title": "Basil Mentaiko Pasta (Sung Si Kyung Style)",
+  "summary": "A creamy salted pollock roe pasta with white wine, cream and plenty of fresh basil. Adapted from Sung Si Kyung's cooking method for two servings, ready in about 20 minutes.\n\nSource: Sung Si Kyung's official YouTube video (2026-11-27) — https://youtu.be/PtJ2Q7FZkbw",
+  "servings": 2,
+  "tags": [
+    "Noodles/Pasta",
+    "Japanese"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Spaghetti",
+      "amount": "200 g"
+    },
+    {
+      "name": "Low-salt myeongnan-jeot (salted pollock roe, ready to eat raw)",
+      "amount": "100 g"
+    },
+    {
+      "name": "Fresh basil leaves",
+      "amount": "25 g"
+    },
+    {
+      "name": "Garlic cloves",
+      "amount": "5"
+    },
+    {
+      "name": "Olive oil",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Crushed red pepper flakes",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Dry white wine",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Unsweetened heavy or whipping cream (at least 30% fat)",
+      "amount": "200 ml"
+    },
+    {
+      "name": "Water",
+      "amount": "2 L"
+    },
+    {
+      "name": "Salt",
+      "amount": "10 g for pasta water and up to 1/4 tsp to taste"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Wash and dry the basil leaves. Reserve 5 g for garnish and finely chop the remaining 20 g. Finely mince the 5 garlic cloves. Split the roe sacs and scrape out the roe. Refrigerate 80 g for the sauce and 20 g for garnish separately."
+    },
+    {
+      "id": 2,
+      "description": "Bring 2 L water and 10 g salt to a boil. Add 200 g spaghetti and cook for 1 minute less than the package instructions, about 7 minutes if the recommended time is 8 minutes. Reserve 150 ml pasta water."
+    },
+    {
+      "id": 3,
+      "description": "While the pasta cooks, add 2 tbsp olive oil and the minced garlic to a pan. Cook over low heat for 1–2 minutes, stirring to avoid burning the garlic. Add 1/4 tsp crushed red pepper flakes and cook for 10 seconds more."
+    },
+    {
+      "id": 4,
+      "description": "Add 50 ml white wine and simmer over medium heat for 1–2 minutes until reduced by about half. Add 200 ml cream. Reduce the heat to low, add the 80 g roe for the sauce and 2 tbsp (30 ml) pasta water, and stir to break up the roe. Simmer gently for 1–2 minutes, stirring."
+    },
+    {
+      "id": 5,
+      "description": "Add the 20 g chopped basil and cooked spaghetti to the sauce. Toss over medium-low heat for 1–2 minutes, adding the remaining pasta water a tablespoon at a time as needed to coat the pasta smoothly and finish cooking it. Taste for saltiness and add salt gradually if needed, up to 1/4 tsp."
+    },
+    {
+      "id": 6,
+      "description": "Turn off the heat and divide the pasta between two plates. Top each with half of the reserved 20 g ready-to-eat roe and 5 g basil, then serve immediately. If the roe is not suitable for raw consumption or raw roe should be avoided, add the garnish portion in step 4 as well and cook it thoroughly."
+    }
+  ]
+}
