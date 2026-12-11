@@ -1,0 +1,91 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "padakjeon",
+  "locale": "en",
+  "title": "Padakjeon — Chicken and Scallion Pancake (Sung Si Kyung Style)",
+  "summary": "A crispy Korean pancake made with finely cut chicken, scallions and hot green chili, bound with potato starch and Korean frying mix. A little curry powder and beer add flavor and adjust the batter. Adapted from Sung Si Kyung's cooking method for two servings, ready in about 25 minutes.\n\nSource: Sung Si Kyung's official YouTube video (2026-10-21) — https://youtu.be/Vlzn-egT5w8",
+  "servings": 2,
+  "tags": [
+    "Main Dish",
+    "Korean",
+    "Food with Drinks"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Boneless skinless chicken thighs",
+      "amount": "250 g"
+    },
+    {
+      "name": "Large scallions (daepa, Korean green onion)",
+      "amount": "130 g"
+    },
+    {
+      "name": "Cheongyang chili (hot green chili)",
+      "amount": "1"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Black pepper",
+      "amount": "1/8 tsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Cooking wine (matsul, Korean cooking wine)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Potato starch",
+      "amount": "25 g"
+    },
+    {
+      "name": "Korean frying mix (twigim-garu)",
+      "amount": "25 g"
+    },
+    {
+      "name": "Curry powder",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Beer",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "3 tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Pat the chicken thighs dry, trim tough tendons and excess fat, and cut into 0.8–1 cm pieces. Halve the large scallions lengthwise and cut into 2–3 cm lengths. Thinly slice the hot green chili."
+    },
+    {
+      "id": 2,
+      "description": "Combine the chicken, 1/4 tsp salt, 1/8 tsp black pepper, 1/2 tsp sugar and 1 tbsp cooking wine in a bowl. Mix well and marinate for 5 minutes. Mix in the scallions and chili."
+    },
+    {
+      "id": 3,
+      "description": "Add 25 g potato starch, 25 g frying mix and 1/2 tsp curry powder and toss to coat evenly. Gradually mix in 40 ml beer to form a thick batter that just binds the chicken and scallions together."
+    },
+    {
+      "id": 4,
+      "description": "Heat 2 tbsp cooking oil in a 26–28 cm skillet over medium heat. Add all the batter and spread into one large pancake, about 24 cm across and 1 cm thick. Press gently so thick chicken pieces do not overlap."
+    },
+    {
+      "id": 5,
+      "description": "Cook over medium-low heat for 6–8 minutes until the edges set and the underside is golden. Flip with a wide spatula or a plate. Drizzle the remaining 1 tbsp oil around the edges and cook over medium-low heat for another 6–8 minutes. Check that the thickest chicken pieces reach an internal temperature of at least 74°C; cook longer over low heat if needed."
+    },
+    {
+      "id": 6,
+      "description": "Once both sides are golden and the chicken is fully cooked, transfer to a plate. Rest for about 1 minute, cut into bite-sized pieces and serve while crisp."
+    }
+  ]
+}
