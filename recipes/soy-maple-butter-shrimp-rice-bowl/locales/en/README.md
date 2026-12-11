@@ -4,6 +4,8 @@
 
 Golden shrimp coated with minced garlic, butter, soy sauce and maple syrup, served over rice with crisp garlic chips and scallions. Adapted from Sung Si Kyung's cooking method for two servings, ready in about 20 minutes.
 
+Source: Sung Si Kyung's official YouTube video (2026-12-10) — <https://youtu.be/ejOBdRfpJT4>
+
 - Servings: 2
 - Category: One-Dish Meal
 
