@@ -1,0 +1,110 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "kkansyo-saeu",
+  "locale": "en",
+  "title": "Kkansyo Saeu (Korean-Chinese Chili Shrimp)",
+  "summary": "Crispy double-fried shrimp tossed in a sweet, tangy and spicy ketchup and doubanjiang sauce with diced vegetables. A Korean-Chinese restaurant-style home recipe, ready in about 35 minutes.",
+  "servings": 2,
+  "tags": [
+    "Main Side Dish",
+    "Chinese"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Peeled, deveined raw shrimp",
+      "amount": "300 g"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Egg white",
+      "amount": "1"
+    },
+    {
+      "name": "Potato starch",
+      "amount": "70 g + 1 tsp"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "500 ml + 1 tbsp"
+    },
+    {
+      "name": "Onion",
+      "amount": "60 g"
+    },
+    {
+      "name": "Red bell pepper",
+      "amount": "40 g"
+    },
+    {
+      "name": "Green bell pepper",
+      "amount": "40 g"
+    },
+    {
+      "name": "Garlic",
+      "amount": "3 cloves"
+    },
+    {
+      "name": "Ginger",
+      "amount": "5 g"
+    },
+    {
+      "name": "Ketchup",
+      "amount": "3 tbsp"
+    },
+    {
+      "name": "Doubanjiang (fermented chili bean paste)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Vinegar",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Regular soy sauce",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Water",
+      "amount": "80 ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "If frozen, thaw 300 g shrimp in the refrigerator. Pat completely dry, toss with 1/4 tsp salt and a pinch of pepper, and rest for 5 minutes. Dice the onion and both bell peppers into 5 mm pieces; finely mince the garlic and ginger."
+    },
+    {
+      "id": 2,
+      "description": "Mix 3 tbsp ketchup, 1 tbsp doubanjiang, 1 tbsp sugar, 1 tbsp vinegar, 1 tsp soy sauce and 60 ml water. In a separate bowl, stir 1 tsp potato starch into the remaining 20 ml water to make a slurry."
+    },
+    {
+      "id": 3,
+      "description": "Toss the shrimp with 1 egg white, then gradually add 70 g potato starch to coat evenly. Mix until no dry powder remains and shake off thick clumps."
+    },
+    {
+      "id": 4,
+      "description": "Heat 500 ml oil to 170–175°C in a deep pot, keeping the oil below half the pot's height. Fry the shrimp in two batches for 2–3 minutes each, until opaque and the center reaches 63°C; drain on a rack. Heat the oil to 185°C and fry each batch again for 20–30 seconds, then drain."
+    },
+    {
+      "id": 5,
+      "description": "Heat 1 tbsp oil in a separate pan over medium heat and stir-fry the minced garlic and ginger for 20 seconds. Add the onion and both bell peppers and stir-fry over medium-high heat for 1–2 minutes. Add the prepared sauce and simmer for 1 minute. Stir the slurry again, gradually add it, and simmer for 20–30 seconds until glossy."
+    },
+    {
+      "id": 6,
+      "description": "Turn off the heat, add the fried shrimp and toss gently for just 10–15 seconds. Transfer to a plate immediately and serve at once to keep the coating from becoming soggy."
+    }
+  ]
+}
