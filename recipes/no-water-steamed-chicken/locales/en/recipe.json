@@ -1,0 +1,78 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "no-water-steamed-chicken",
+  "locale": "en",
+  "title": "No-Water Steamed Chicken (Sung Si Kyung Style)",
+  "summary": "Chinese-style chicken thighs, lightly seared on the skin side, seasoned with Shaoxing wine, soy sauce and oyster sauce, and gently cooked over onions and ginger. Adapted from Sung Si Kyung's method, using the juices released by the chicken and vegetables without adding water or stock. Ready in about 30 minutes.\n\nSource: Sung Si Kyung's official YouTube video, Steamed Chicken — https://youtu.be/5-odaOzasSc",
+  "servings": 2,
+  "tags": [
+    "Main Dish",
+    "Chinese"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Boneless skin-on chicken thighs",
+      "amount": "500 g"
+    },
+    {
+      "name": "Unsalted Shaoxing rice wine",
+      "amount": "4 tbsp"
+    },
+    {
+      "name": "Korean-style brewed soy sauce (jin-ganjang)",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Oyster sauce",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Onions",
+      "amount": "1 1/2 (about 300 g)"
+    },
+    {
+      "name": "Fresh ginger",
+      "amount": "15 g"
+    },
+    {
+      "name": "Scallions",
+      "amount": "50 g"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Sesame oil",
+      "amount": "1 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Pat the chicken thighs dry with paper towels and halve large pieces into 5–6 cm portions. Slice the onions 1 cm thick and the ginger 2 mm thick. Cut the scallions into 4–5 cm lengths."
+    },
+    {
+      "id": 2,
+      "description": "Place the chicken skin-side down in a dry skillet and sear over medium heat for 3–4 minutes. When the skin is pale golden and some fat has rendered, transfer the chicken to a bowl. It does not need to be cooked through yet."
+    },
+    {
+      "id": 3,
+      "description": "Toss the chicken with 4 tbsp Shaoxing wine, 2 tbsp soy sauce and 2 tbsp oyster sauce. Add the rendered chicken fat from the skillet and marinate for about 5 minutes while cooking the vegetables in the next step."
+    },
+    {
+      "id": 4,
+      "description": "Add 1 tbsp neutral oil, the ginger and onions to a heavy-bottomed pot with a tight-fitting lid. Sauté over medium heat for 3–4 minutes, stirring until the onions begin to turn translucent and fragrant. Spread the onions evenly over the bottom."
+    },
+    {
+      "id": 5,
+      "description": "Arrange the chicken skin-side up over the onions in a single layer, pour in all the marinade, scatter the scallions over the top and cover. When the liquid starts simmering, reduce the heat to low and cook for 15 minutes. Do not add water or stock."
+    },
+    {
+      "id": 6,
+      "description": "Open the lid and check that enough liquid has been released. If needed, cover and continue cooking over low heat until the thickest part of the chicken reaches at least 74°C. If the chicken is cooked but there is excess liquid, simmer uncovered over medium heat for just 1–2 minutes. Turn off the heat, drizzle with 1 tsp sesame oil, and serve the chicken and tender onions with their cooking juices."
+    }
+  ]
+}
