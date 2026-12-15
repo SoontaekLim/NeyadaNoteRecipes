@@ -1,0 +1,79 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "menbosha",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Menbosha (Chinese-Style Shrimp Toast)",
+  "summary": "Crisp Chinese-style fried bread sandwiches filled with a juicy, springy shrimp mixture. Makes about 8 pieces for 2 servings in about 30 minutes.",
+  "tags": [
+    "Drinking Snack",
+    "Snack",
+    "Chinese"
+  ],
+  "ingredients": [
+    {
+      "name": "Raw shrimp, peeled and deveined",
+      "amount": "200 g"
+    },
+    {
+      "name": "White sandwich bread",
+      "amount": "4 slices"
+    },
+    {
+      "name": "Egg white",
+      "amount": "15 g"
+    },
+    {
+      "name": "Potato starch",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Green onion",
+      "amount": "10 g"
+    },
+    {
+      "name": "Minced ginger",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Ground pepper",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Neutral frying oil",
+      "amount": "about 600 ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "If using frozen shrimp, thaw in the refrigerator and pat completely dry. Finely mince 150 g of the shrimp with a knife until sticky, and chop the remaining 50 g into 5 mm pieces for texture. Finely chop 10 g of green onion."
+    },
+    {
+      "id": 2,
+      "description": "Combine all the shrimp, 10 g green onion, 15 g egg white, 1 tbsp potato starch, 1/2 tsp minced ginger, 1/4 tsp salt and 1 pinch ground pepper in a bowl. Stir in one direction for 1–2 minutes until the mixture becomes sticky."
+    },
+    {
+      "id": 3,
+      "description": "Trim the crusts from all 4 bread slices and cut each into quarters to make 16 small squares. Divide the shrimp mixture evenly among 8 squares, spreading it about 1 cm thick. Cover with the remaining 8 squares and press gently to seal."
+    },
+    {
+      "id": 4,
+      "description": "Pour about 600 ml of oil into a deep pot, filling it no more than halfway, and heat over medium heat to 150–155°C. Fry 3–4 sandwiches at a time for 3–4 minutes, adjusting to medium-low heat as needed. Turn halfway through until both sides are pale golden. Make sure the shrimp centers reach at least 63°C and are opaque before removing. Fry a little longer at the same temperature if needed."
+    },
+    {
+      "id": 5,
+      "description": "Once all pieces have been fried once, raise the oil temperature to 170°C. Fry again in batches for 30–60 seconds until both sides are deep golden and crisp. Remove immediately if they darken too quickly."
+    },
+    {
+      "id": 6,
+      "description": "Drain on a wire rack for 1–2 minutes and serve warm. Avoid stacking the pieces so the bread stays crisp and the shrimp filling remains juicy."
+    }
+  ]
+}
