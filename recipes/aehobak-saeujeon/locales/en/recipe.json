@@ -1,0 +1,75 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "aehobak-saeujeon",
+  "locale": "en",
+  "title": "Korean Zucchini & Shrimp Pancakes (Sung Si Kyung Style)",
+  "summary": "A two-serving adaptation of Sung Si Kyung's zucchini and shrimp pancakes. Potato starch replaces eggs and wheat flour, while oyster sauce adds savory depth. The pancakes turn crisp outside and pleasantly chewy inside.",
+  "servings": 2,
+  "tags": [
+    "Side Dish",
+    "Drinking Snack",
+    "Korean"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Aehobak (Korean zucchini)",
+      "amount": "1 (300 g)"
+    },
+    {
+      "name": "Peeled raw shrimp (fresh or frozen)",
+      "amount": "200 g"
+    },
+    {
+      "name": "Cheongyang chili peppers (Korean hot green chilies)",
+      "amount": "1–2"
+    },
+    {
+      "name": "Potato starch",
+      "amount": "3 tbsp (30 g)"
+    },
+    {
+      "name": "Oyster sauce",
+      "amount": "1/2 tbsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Cooking wine",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "3 tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Wash and julienne the zucchini into 2–3 mm strips. Regular zucchini works as a substitute. Toss with 1 tsp salt in a bowl and leave for 10 minutes."
+    },
+    {
+      "id": 2,
+      "description": "Firmly squeeze the salted zucchini a handful at a time to remove excess moisture, then shorten any long strips. Excess moisture can make the pancakes soggy."
+    },
+    {
+      "id": 3,
+      "description": "Thaw frozen raw shrimp in the refrigerator beforehand. Toss the peeled shrimp with 1 tbsp cooking wine and leave for 5 minutes. Pat dry with paper towels and chop coarsely into 5–10 mm pieces. Finely chop 1–2 green chilies; use just one for less heat."
+    },
+    {
+      "id": 4,
+      "description": "Combine the zucchini, shrimp, chilies, 3 tbsp (30 g) potato starch and 1/2 tbsp oyster sauce in a bowl. Mix evenly until the ingredients cling together. Do not add water or eggs."
+    },
+    {
+      "id": 5,
+      "description": "Preheat a frying pan over medium heat and use the 3 tbsp oil in batches. Spoon in the mixture and flatten each pancake to 6–7 cm in diameter and about 8 mm thick. Cook over medium-low heat for 3–4 minutes. Work in batches to avoid crowding the pan."
+    },
+    {
+      "id": 6,
+      "description": "When the underside is golden, flip and press gently with a spatula. Cook the other side for 3–4 minutes. Make sure the shrimp are opaque and fully cooked through at the center; when both sides are crisp, transfer to a plate and serve warm."
+    }
+  ]
+}
