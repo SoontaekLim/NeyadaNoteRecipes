@@ -1,0 +1,78 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "gyeran-guk",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "locale": "en",
+  "title": "Gyeran-guk (Korean Egg Soup)",
+  "summary": "A light Korean soup with soft ribbons of egg and scallions in a clear dried anchovy and kelp broth. Ready in about 20 minutes.",
+  "tags": [
+    "Soup/Stew",
+    "Korean"
+  ],
+  "ingredients": [
+    {
+      "name": "Eggs",
+      "amount": "3"
+    },
+    {
+      "name": "Water",
+      "amount": "700ml"
+    },
+    {
+      "name": "Dried anchovies for stock",
+      "amount": "10g"
+    },
+    {
+      "name": "Dried dasima (kelp)",
+      "amount": "4g"
+    },
+    {
+      "name": "Scallions",
+      "amount": "30g"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Guk-ganjang (Korean soup soy sauce)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/8 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Slice 30g scallions into rounds 2–3 mm thick. Crack 3 eggs into a bowl and beat lightly until the whites and yolks are combined."
+    },
+    {
+      "id": 2,
+      "description": "Remove the guts from 10g dried anchovies. Place 700ml water, the anchovies and 4g kelp in a pot and heat over medium heat. Remove the kelp just before boiling, then simmer gently over medium-low heat for 10 minutes and remove the anchovies."
+    },
+    {
+      "id": 3,
+      "description": "Add 1 tbsp soup soy sauce and 1/2 tsp minced garlic to the broth and bring to a boil over medium heat."
+    },
+    {
+      "id": 4,
+      "description": "When the broth boils, reduce to medium-low heat and slowly pour in the beaten eggs in a circular motion. Do not stir for about 30 seconds so the eggs form soft curds."
+    },
+    {
+      "id": 5,
+      "description": "When the eggs begin to set into soft curds, add the scallions and simmer for another 1–2 minutes until the eggs are fully cooked."
+    },
+    {
+      "id": 6,
+      "description": "Add 1/8 tsp black pepper, then gradually season with up to 1/4 tsp salt to taste. Turn off the heat and divide evenly between two bowls."
+    }
+  ]
+}
