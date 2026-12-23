@@ -1,0 +1,99 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "kimchi-buchimgae",
+  "locale": "en",
+  "title": "Kimchi Pancake (Kimchi-buchimgae)",
+  "summary": "A crispy Korean savory pancake made with well-fermented napa cabbage kimchi, onion, green onion, and green chili folded into a thin cold batter of Korean pancake mix and frying mix, pan-fried in generous oil until crisp and golden. Served hot with a tangy soy-vinegar dipping sauce.",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "tags": [
+    "Main Dish",
+    "Korean",
+    "Food with Drinks"
+  ],
+  "ingredients": [
+    {
+      "name": "Well-fermented napa cabbage kimchi (excess filling shaken off)",
+      "amount": "250g"
+    },
+    {
+      "name": "Kimchi juice",
+      "amount": "4 tbsp (60ml)"
+    },
+    {
+      "name": "Onion",
+      "amount": "1/4 medium (about 50g)"
+    },
+    {
+      "name": "Green onion",
+      "amount": "1/2 stalk (about 40g)"
+    },
+    {
+      "name": "Korean green chili pepper (Cheongyang, or serrano)",
+      "amount": "1 (about 10g)"
+    },
+    {
+      "name": "Korean pancake mix (buchim-garu)",
+      "amount": "100g (about 2/3 cup)"
+    },
+    {
+      "name": "Korean frying mix (twigim-garu)",
+      "amount": "50g (about 1/3 cup)"
+    },
+    {
+      "name": "Cold water",
+      "amount": "160ml"
+    },
+    {
+      "name": "Fine Korean red pepper flakes (gochugaru)",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Sugar",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "6 tbsp (3 tbsp per pancake, divided)"
+    },
+    {
+      "name": "Regular soy sauce (jin-ganjang)",
+      "amount": "1 tbsp (for dipping sauce)"
+    },
+    {
+      "name": "Vinegar",
+      "amount": "1/2 tbsp (for dipping sauce)"
+    },
+    {
+      "name": "Water",
+      "amount": "1 tbsp (for dipping sauce)"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Shake off excess seasoning paste from 250g well-fermented napa cabbage kimchi and chop into bite-sized pieces, 1.5–2cm wide. Thinly slice 1/4 onion (about 50g) into 3mm strips, and slice 1/2 green onion (about 40g) and 1 green chili pepper (about 10g) into 2–3mm rings."
+    },
+    {
+      "id": 2,
+      "description": "In a small dish, stir together 1 tbsp soy sauce, 1/2 tbsp vinegar, and 1 tbsp water for the dipping sauce and set aside. In a large bowl, combine 100g Korean pancake mix, 50g Korean frying mix, 1 tsp fine gochugaru, and 1/2 tsp sugar. Pour in 160ml cold water and 4 tbsp (60ml) kimchi juice, mixing lightly until mostly smooth."
+    },
+    {
+      "id": 3,
+      "description": "Add the chopped kimchi, sliced onion, green onion, and green chili to the step 2 batter and fold gently just until everything is evenly coated. Avoid overmixing so the pancake stays crisp."
+    },
+    {
+      "id": 4,
+      "description": "Heat 2 tbsp neutral oil in a 26–28cm skillet over medium heat until hot. Ladle half of the batter into the pan and spread thinly and evenly into a 22–24cm pancake, about 4–5mm thick. Pan-fry over medium heat for 3–4 minutes until the edges crisp up and the underside turns golden reddish-brown."
+    },
+    {
+      "id": 5,
+      "description": "Once the underside is set and the pancake slides easily when you shake the pan, flip it with a spatula. Drizzle 1 tbsp oil around the edges of the pan, press the top gently with the spatula, and cook over medium heat for another 2–3 minutes until crisp."
+    },
+    {
+      "id": 6,
+      "description": "Transfer the finished pancake to a plate or paper towel-lined rack to rest briefly. Repeat with the remaining half of the batter—starting with 2 tbsp oil and adding the final 1 tbsp around the edges after flipping—to make 2 pancakes in total. Cut or tear into bite-sized pieces and serve immediately while hot and crisp alongside the dipping sauce."
+    }
+  ]
+}
