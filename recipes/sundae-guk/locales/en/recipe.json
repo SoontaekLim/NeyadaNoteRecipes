@@ -1,0 +1,90 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "sundae-guk",
+  "locale": "en",
+  "title": "Sundae-guk (Korean Blood Sausage Soup)",
+  "summary": "A milky pork bone broth with Korean blood sausage and cooked pork, seasoned with ground perilla seeds and salted fermented shrimp. Serve with spicy dadaegi on the side; ready in about 25 minutes.",
+  "servings": 2,
+  "tags": [
+    "Soup/Stew",
+    "Korean"
+  ],
+  "coverImage": "images/cover.webp",
+  "ingredients": [
+    {
+      "name": "Sundae (Korean blood sausage), fully cooked",
+      "amount": "300g"
+    },
+    {
+      "name": "Cooked pork head meat or boiled pork",
+      "amount": "200g"
+    },
+    {
+      "name": "Unsalted pork bone broth",
+      "amount": "1L (including 30ml for chili paste)"
+    },
+    {
+      "name": "Green onion",
+      "amount": "50g"
+    },
+    {
+      "name": "Garlic chives",
+      "amount": "30g"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 1/2 tbsp (1 tbsp for soup, 1/2 tbsp for chili paste)"
+    },
+    {
+      "name": "Ground perilla seeds",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Saeujeot (salted fermented shrimp)",
+      "amount": "1 tbsp (adjust to taste)"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Cooked rice",
+      "amount": "2 bowls"
+    },
+    {
+      "name": "Gochugaru (Korean chili flakes)",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Guk-ganjang (Korean soup soy sauce)",
+      "amount": "1 tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Slice 300g fully cooked sundae into 2cm rounds and cut 200g cooked pork head meat or boiled pork into bite-sized pieces. Thinly slice 50g green onion and cut 30g garlic chives into 4cm lengths. Substitute boiled pork belly or shoulder if head meat is unavailable."
+    },
+    {
+      "id": 2,
+      "description": "In a small bowl, mix 2 tbsp gochugaru, 1/2 tbsp minced garlic, 1 tbsp soup soy sauce and 2 tbsp (30ml) pork bone broth to make dadaegi (spicy seasoning paste). Let stand for 10 minutes."
+    },
+    {
+      "id": 3,
+      "description": "Place the remaining 970ml pork bone broth, 200g cooked pork and 1 tbsp minced garlic in a pot. Bring to a boil over medium-high heat, then reduce to medium and simmer for 10 minutes."
+    },
+    {
+      "id": 4,
+      "description": "Add the sundae and gently simmer over medium-low heat for 4–5 minutes until heated through. Avoid vigorous boiling or frequent stirring to prevent the sausage from splitting. Thaw or cook frozen sundae according to the package directions before use."
+    },
+    {
+      "id": 5,
+      "description": "Add 50g green onion, 2 tbsp ground perilla seeds and 1/4 tsp black pepper, and simmer for 1 more minute. Add up to 1 tbsp saeujeot gradually, tasting as you go."
+    },
+    {
+      "id": 6,
+      "description": "Divide the soup between two bowls and top with 30g garlic chives. Serve with two bowls of rice and the dadaegi on the side, stirring a little paste into the soup to taste."
+    }
+  ]
+}
