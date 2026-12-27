@@ -1,0 +1,129 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "vietnamese-spring-rolls",
+  "locale": "en",
+  "title": "Vietnamese Fresh Spring Rolls (Wolnamssam)",
+  "summary": "A vibrant Korean-style Vietnamese spring roll platter with crisp julienned vegetables, sweet pineapple, poached shrimp, and savory stir-fried beef wrapped in soft rice paper, served with homemade peanut sauce and sweet-tangy fish sauce chili dip.",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "tags": [
+    "Main Dish"
+  ],
+  "ingredients": [
+    {
+      "name": "Rice paper wrappers (about 22cm diameter)",
+      "amount": "16 sheets"
+    },
+    {
+      "name": "Thinly sliced beef (bulgogi cut)",
+      "amount": "150g"
+    },
+    {
+      "name": "Peeled and deveined raw shrimp",
+      "amount": "120g (about 10–12 shrimp)"
+    },
+    {
+      "name": "Bell peppers (1/2 red and 1/2 yellow)",
+      "amount": "160g"
+    },
+    {
+      "name": "Cucumber",
+      "amount": "1/2 (about 100g)"
+    },
+    {
+      "name": "Carrot",
+      "amount": "1/3 (about 60g)"
+    },
+    {
+      "name": "Onion",
+      "amount": "1/4 (about 50g)"
+    },
+    {
+      "name": "Perilla leaves (kkaennip, Korean sesame leaves)",
+      "amount": "10 leaves (about 15g)"
+    },
+    {
+      "name": "Radish sprouts (musun)",
+      "amount": "30g (about 1/2 pack)"
+    },
+    {
+      "name": "Canned pineapple slices",
+      "amount": "2 rings (about 80g)"
+    },
+    {
+      "name": "Mirin (sweet cooking rice wine)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Neutral cooking oil",
+      "amount": "1/2 tbsp"
+    },
+    {
+      "name": "Soy sauce",
+      "amount": "2 tbsp (1 tbsp for beef marinade, 1 tbsp for peanut sauce)"
+    },
+    {
+      "name": "Sugar",
+      "amount": "2 tbsp (1/2 tbsp for beef marinade, 1/2 tbsp for peanut sauce, 1 tbsp for fish sauce chili dip)"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tsp (1/2 tsp for beef marinade, 1/2 tsp for fish sauce chili dip)"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Smooth peanut butter",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Vinegar (or lemon juice)",
+      "amount": "2 1/2 tbsp (1 tbsp for peanut sauce, 1 1/2 tbsp for fish sauce chili dip)"
+    },
+    {
+      "name": "Fish sauce (or Korean anchovy fish sauce, myeolchi-aekjeot)",
+      "amount": "1 1/2 tbsp"
+    },
+    {
+      "name": "Red chili pepper (or Korean spicy green chili, cheongyang-gochu)",
+      "amount": "1/2"
+    },
+    {
+      "name": "Water (for sauces)",
+      "amount": "5 tbsp (2 tbsp warm water for peanut sauce, 3 tbsp for fish sauce chili dip)"
+    },
+    {
+      "name": "Warm water (for dipping rice paper)",
+      "amount": "500ml (about 45–50°C)"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Thinly slice 1/4 onion (about 50g) to 2–3mm thickness, soak in cold water for 10 minutes to remove sharpness, then drain in a strainer. Seed 1/2 red and 1/2 yellow bell pepper (160g total) and julienne into 5–6cm strips about 3–4mm wide. Cut 1/2 cucumber (about 100g) into matching strips, avoiding the watery seed core. Finely julienne 1/3 carrot (about 60g) into 5–6cm strips about 2–3mm wide, and pat dry 2 canned pineapple slices (about 80g) before cutting them into thin 5–6cm strips. Rinse 10 perilla leaves (about 15g), pat dry, remove stems, and halve lengthwise; trim the roots from 30g radish sprouts, rinse, and drain well."
+    },
+    {
+      "id": 2,
+      "description": "Bring a small pot of water (enough to submerge the shrimp) to a boil over high heat. Add 1 tbsp mirin and 120g peeled raw shrimp (about 10–12 shrimp) and poach for 1 minute 30 seconds–2 minutes until pink and opaque throughout. Remove with a slotted spoon to a strainer to drain and cool, then slice any larger shrimp lengthwise in half so they wrap neatly."
+    },
+    {
+      "id": 3,
+      "description": "Cut 150g thinly sliced bulgogi beef into bite-sized pieces in a bowl and toss evenly with 1 tbsp soy sauce, 1/2 tbsp sugar, 1/2 tsp minced garlic, and 1/4 tsp ground black pepper. Heat 1/2 tbsp neutral cooking oil in a skillet over medium-high heat, add the seasoned beef, and stir-fry quickly for 2–3 minutes until no pink remains and most of the liquid evaporates. Transfer to a plate to cool slightly."
+    },
+    {
+      "id": 4,
+      "description": "In a small bowl, whisk together 2 tbsp smooth peanut butter, 1 tbsp soy sauce, 1 tbsp vinegar (or lemon juice), 1/2 tbsp sugar, and 2 tbsp warm water until completely smooth for the peanut sauce. In another small bowl, stir 1 1/2 tbsp fish sauce (or Korean anchovy fish sauce), 3 tbsp water, 1 1/2 tbsp vinegar (or lemon juice), 1 tbsp sugar, 1/2 tsp minced garlic, and 1/2 finely chopped red chili (or Korean green chili) until the sugar dissolves for the fish sauce chili dip."
+    },
+    {
+      "id": 5,
+      "description": "Arrange the prepared bell peppers, cucumber, carrot, onion, perilla leaves, radish sprouts, pineapple, poached shrimp, and stir-fried beef neatly by color and type on a large platter. Serve at the table alongside the 16 rice paper wrappers, both dipping sauces, and a wide bowl filled with 500ml warm water at 45–50°C."
+    },
+    {
+      "id": 6,
+      "description": "Dip 1 rice paper sheet evenly into the warm water for 3–5 seconds and lay it flat on an individual plate (avoid soaking too long or using overly hot water, as the wrapper will tear easily). Place half a perilla leaf near the lower center, top with your choice of vegetables, pineapple, shrimp, and beef, fold both sides inward, and roll tightly from the bottom up. Dip into the peanut sauce or fish sauce chili dip and enjoy."
+    }
+  ]
+}
