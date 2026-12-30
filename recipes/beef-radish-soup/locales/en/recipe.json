@@ -1,0 +1,78 @@
+{
+  "format": "neyadanote.recipe",
+  "schemaVersion": 1,
+  "id": "beef-radish-soup",
+  "locale": "en",
+  "title": "Korean Beef Radish Soup (Sogogi-muguk)",
+  "summary": "A comforting Korean clear soup made by sautéing beef brisket and sweet Korean radish in sesame oil, then simmering until tender and deeply savory. Light yet rich in flavor, it pairs well with everyday rice meals and takes about 35 minutes to make.",
+  "servings": 2,
+  "coverImage": "images/cover.webp",
+  "tags": [
+    "Soup/Stew",
+    "Korean"
+  ],
+  "ingredients": [
+    {
+      "name": "Beef brisket (yangji)",
+      "amount": "150g"
+    },
+    {
+      "name": "Korean radish (mu, or daikon)",
+      "amount": "250g"
+    },
+    {
+      "name": "Green onion",
+      "amount": "40g"
+    },
+    {
+      "name": "Water",
+      "amount": "1L"
+    },
+    {
+      "name": "Sesame oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Korean soup soy sauce (guk-ganjang)",
+      "amount": "1 1/2 tbsp"
+    },
+    {
+      "name": "Minced garlic",
+      "amount": "1 tsp"
+    },
+    {
+      "name": "Salt",
+      "amount": "1/2 tsp"
+    },
+    {
+      "name": "Ground black pepper",
+      "amount": "1/8 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "description": "Pat 150g beef brisket dry with paper towels and slice against the grain into bite-size pieces (about 3 cm). Peel 250g Korean radish and cut into flat squares about 2.5–3 cm wide and 4–5 mm thick (nabak-sseolgi). Diagonally slice 40g green onion into 1 cm pieces."
+    },
+    {
+      "id": 2,
+      "description": "Add 1 tbsp sesame oil and 150g beef brisket to a pot and sauté over medium heat for 2–3 minutes until the outside of the beef is no longer pink."
+    },
+    {
+      "id": 3,
+      "description": "Add 250g sliced radish and 1/2 tbsp Korean soup soy sauce, and sauté over medium heat for another 2–3 minutes until the edges of the radish turn slightly translucent and absorb the seasoning."
+    },
+    {
+      "id": 4,
+      "description": "Pour in 1L water and bring to a boil over high heat. Once boiling, skim off the foam rising to the surface with a spoon, reduce to medium-low heat, partially cover, and simmer for 15–20 minutes until the radish turns translucent and yields easily when pierced with a chopstick."
+    },
+    {
+      "id": 5,
+      "description": "Stir in the remaining 1 tbsp Korean soup soy sauce and 1 tsp minced garlic, and simmer over medium heat for 3–4 minutes more to deepen the savory flavor of the broth."
+    },
+    {
+      "id": 6,
+      "description": "Add 40g sliced green onion, 1/2 tsp salt, and 1/8 tsp ground black pepper, and simmer for 1–2 minutes before turning off the heat. Add the salt gradually to adjust the seasoning to taste, then ladle into bowls and serve hot."
+    }
+  ]
+}
